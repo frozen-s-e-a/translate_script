@@ -1,0 +1,28 @@
+// ==UserScript==
+// @name         GitHub AI 实时翻译 (双语对照)
+// @name:en      GitHub AI Translator (Bilingual)
+// @namespace    https://github.com/frozen-s-e-a/translate_script
+// @version      1.1.0
+// @description  实时翻译 GitHub 网页，双语对照展示。内置 OpenAI 兼容接口与 Anthropic Claude，专为技术文档优化，支持自定义术语表、划词/悬停翻译与单段重试。
+// @description:en Real-time bilingual translation for GitHub, powered by AI (OpenAI-compatible & Anthropic). Glossary, selection/hover translate and per-block retry.
+// @author       frozen-s-e-a
+// @match        https://github.com/*
+// @match        https://gist.github.com/*
+// @icon         https://github.githubassets.com/favicons/favicon.png
+// @grant        GM_xmlhttpRequest
+// @grant        GM_setValue
+// @grant        GM_getValue
+// @grant        GM_deleteValue
+// @grant        GM_registerMenuCommand
+// @grant        GM_addStyle
+// @connect      api.openai.com
+// @connect      api.anthropic.com
+// @connect      api.deepseek.com
+// @connect      open.bigmodel.cn
+// @connect      dashscope.aliyuncs.com
+// @connect      localhost
+// @connect      127.0.0.1
+// @connect      *
+// @run-at       document-idle
+// @license      MIT
+// ==/UserScript==

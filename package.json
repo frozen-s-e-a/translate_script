@@ -1,0 +1,17 @@
+{
+  "name": "github-ai-translate",
+  "version": "1.1.0",
+  "description": "实时翻译 GitHub 网页的油猴脚本：双语对照 + 可切换 AI 引擎（OpenAI 兼容 / Anthropic Claude），划词/悬停翻译、单段重试、自定义术语表。",
+  "license": "MIT",
+  "author": "frozen-s-e-a",
+  "type": "commonjs",
+  "scripts": {
+    "build": "node build.js",
+    "check": "node build.js && node --check dist/github-ai-translate.user.js"
+  },
+  "files": [
+    "src",
+    "dist",
+    "build.js"
+  ]
+}
