@@ -7,11 +7,13 @@
   "type": "commonjs",
   "scripts": {
     "build": "node build.js",
-    "check": "node build.js && node --check dist/github-ai-translate.user.js"
+    "check": "node build.js && node --check dist/github-ai-translate.user.js",
+    "test": "node test/run.js"
   },
   "files": [
     "src",
     "dist",
+    "test",
     "build.js"
   ]
 }

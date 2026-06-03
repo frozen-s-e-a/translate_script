@@ -132,6 +132,15 @@ npm run build      # 或：node build.js
 
 构建脚本会把模块拼接进同一个 IIFE 作用域，输出到 `dist/`，并自动用 `node --check` 校验产物语法。修改 `src/modules/` 后重新构建即可。
 
+### 测试
+
+```bash
+npm test           # 运行零依赖单元测试（test/run.js）
+```
+
+- 自动化测试覆盖纯逻辑：文本筛选 `isTranslatable`、缓存键 `hashKey`、模型返回的 JSON 容错解析 `extractJsonArray`、技术翻译提示词与术语表注入 `buildSystemPrompt`。
+- 依赖浏览器/网络的交互（双语渲染、划词、悬停、重试、SPA、真实接口调用）见手动测试清单 [`test/MANUAL-QA.md`](test/MANUAL-QA.md)，合并前建议逐项走一遍。
+
 ## 许可证
 
 MIT
